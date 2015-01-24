@@ -49,11 +49,8 @@ Weasel Your Way to the Top: How to Handle a Technical Interview
 
 ### Jim Duey
 
-language called  Toccata
-
-http://toccata.io
-http://www.codemash.org/session/composing-a-compiler/
-
+Functional-Programming-A-Pragmatic-Introduction
+http://www.infoq.com/presentations/Functional-Programming-A-Pragmatic-Introduction
 
 ### Andrew Rademacher
 https://github.com/AndrewRademacher
