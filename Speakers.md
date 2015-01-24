@@ -47,14 +47,6 @@ Weasel Your Way to the Top: How to Handle a Technical Interview
 * https://plus.google.com/+AndrewBeals
 
 
-### Jim Duey
-
-language called  Toccata
-
-http://toccata.io
-http://www.codemash.org/session/composing-a-compiler/
-
-
 ### Andrew Rademacher
 https://github.com/AndrewRademacher
 
