@@ -38,9 +38,10 @@ Meso
 cquinn@die.net
 Weasel Your Way to the Top: How to Handle a Technical Interview
 
-### jdg 
-
-http://twitter.com/jdg | http://jdg.net | 316-259-8554
+### Jonathan George 
+"Crowdfunding, open source, and you. How to make a living doing what you love and giving back." 
+* http://twitter.com/jdg 
+*http://jdg.net
 
 ### Andrew Beals
 * https://plus.google.com/+AndrewBeals
