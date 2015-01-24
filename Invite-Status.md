@@ -7,3 +7,54 @@ Here is an overview of possible speakers
 * https://www.linkedin.com/in/rcbowen
 Status :Expressed interest. Followup.
 
+### Dave Stokes
+MySQL Community Manager at Oracle
+* https://www.linkedin.com/in/davidmstokes
+* https://twitter.com/stoker
+* https://opensourcedba.wordpress.com/
+Status :Expressed interest. Followup.
+
+### Chris Aniszczyk
+Head of Open Source at Twitter.
+* http://aniszczyk.org/
+* https://twitter.com/cra
+Status :Expressed interest. Followup.
+
+### Mark Stinson
+* https://www.linkedin.com/in/markstinson
+
+### Garrett Honeycutt
+* http://garretthoneycutt.com
+
+### Spencer Hurley 
+* https://plus.google.com/+SpencerHunley/posts
+
+### Dominic Canare
+* https://plus.google.com/+DominicCanare/posts
+
+### John Watkins
+Professor and Chair
+Department of Electrical Engineering and Computer Science
+Wichita State University
+Main: 316-978-3156
+Direct: 316-978-6336
+Web: http://www.wichita.edu/eecs/
+
+### Chris Boden
+the geek group
+* https://plus.google.com/115047734293084060937/posts
+
+### Eric Kaplan
+* omahamakerfaire.com
+
+
+### Greg Lawson 
+Rolling Hills Consolidated Library 
+1912 N. Belt Highway 
+St. Joseph, MO 64506
+* Koha
+
+
+### ACM
+
+http://www.eecs.ku.edu/news/student-events/2014/04/acm-programming/
