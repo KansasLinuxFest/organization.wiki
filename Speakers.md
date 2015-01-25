@@ -25,14 +25,9 @@ james at okeating.net
 * alanr@unix.sh
 * http://assimilationsystems.com
 
-### Xinming (Simon) Ou
-http://www.arguslab.org/
-http://people.cis.ksu.edu/~xou/kansec/
-http://people.cis.ksu.edu/~xou/
-
 ### David Palaitis
-Meso
-* David.Palaitis@twosigma.com
+Apache Mesos
+* David.Palaitis twosigma.com
 
 ### Corey Quinn
 cquinn@die.net
