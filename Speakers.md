@@ -78,3 +78,7 @@ Fart Charade: The usefulness of uselessness
 ### Michael Goetz
 Manager, Solutions Engineering
 mpgoetz@chef.io
+
+###Alexandru Bardas 
+ksu.edu
+https://github.com/arguslab/ancor
