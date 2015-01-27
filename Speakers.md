@@ -21,10 +21,6 @@ james at okeating.net
 * alanr@unix.sh
 * http://assimilationsystems.com
 
-### David Palaitis
-Apache Mesos
-* David.Palaitis twosigma.com
-
 ### Corey Quinn
 cquinn@die.net
 Weasel Your Way to the Top: How to Handle a Technical Interview
@@ -62,12 +58,6 @@ I'd like one of the 1 hour slots if possible.
 Haskell
 KU
 
-### Frank Wiles
-revsys.com
-
-### John 'Warthog9' Hawley ?
-Minnowboard
-
 ### Joe Longstreet
 Fart Charade: The usefulness of uselessness
 
@@ -79,6 +69,10 @@ mpgoetz@chef.io
 ksu.edu
 https://github.com/arguslab/ancor
 
-### Spencer Hurley 
+### Spencer Hunley
 * https://plus.google.com/+SpencerHunley/posts
 Topic : accessibility and assistive technology (AT) in Linux
+
+
+## to confirm
+[[Invite Status]]
