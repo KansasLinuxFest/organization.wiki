@@ -16,10 +16,6 @@ james at okeating.net
 ### Brian Mc Spadden 
 * https://twitter.com/brianmcspadden
 
-##More talks 
-* https://groups.google.com/forum/?hl=en#!forum/kansas-linux-fest
-
-
 ### Alan Robertson
 
 * alanr@unix.sh
@@ -82,3 +78,7 @@ mpgoetz@chef.io
 ###Alexandru Bardas 
 ksu.edu
 https://github.com/arguslab/ancor
+
+### Spencer Hurley 
+* https://plus.google.com/+SpencerHunley/posts
+Topic : accessibility and assistive technology (AT) in Linux
