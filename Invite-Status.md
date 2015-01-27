@@ -61,3 +61,14 @@ St. Joseph, MO 64506
 ### ACM
 
 http://www.eecs.ku.edu/news/student-events/2014/04/acm-programming/
+
+
+### Frank Wiles
+revsys.com
+
+### John 'Warthog9' Hawley ?
+Minnowboard
+
+### David Palaitis
+Apache Mesos
+* David.Palaitis twosigma.com
