@@ -7,9 +7,6 @@ linuxbasement.com
 
 * https://keybase.io/hal9k
 
-###Nick Anderson	
-* I'll likely want to speak about CFEngine and automaton.
-
 ### james o keating
 james at okeating.net
 
