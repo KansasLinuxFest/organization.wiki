@@ -7,12 +7,7 @@ Here is an overview of possible speakers
 * https://www.linkedin.com/in/rcbowen
 Status :Expressed interest. Followup.
 
-### Dave Stokes
-MySQL Community Manager at Oracle
-* https://www.linkedin.com/in/davidmstokes
-* https://twitter.com/stoker
-* https://opensourcedba.wordpress.com/
-Status :Expressed interest. Followup.
+
 
 ### Chris Aniszczyk
 Head of Open Source at Twitter.
