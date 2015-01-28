@@ -74,5 +74,13 @@ Topic : accessibility and assistive technology (AT) in Linux
 Node NPM
 http://devict.org/
 
+### Dave Stokes
+MySQL Community Manager at Oracle
+* https://www.linkedin.com/in/davidmstokes
+* https://twitter.com/stoker
+* https://opensourcedba.wordpress.com/
+
+
 ## to confirm
 [[Invite Status]]
+
