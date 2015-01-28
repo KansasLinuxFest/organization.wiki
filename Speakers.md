@@ -73,6 +73,9 @@ https://github.com/arguslab/ancor
 * https://plus.google.com/+SpencerHunley/posts
 Topic : accessibility and assistive technology (AT) in Linux
 
+#### Seth Etter
+Node NPM
+http://devict.org/
 
 ## to confirm
 [[Invite Status]]
