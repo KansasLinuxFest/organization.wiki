@@ -1,6 +1,5 @@
 ### Fifty OneFifty
 kansas based hacker/podcaster/linux guy
-linuxbasement.com
 "How to Get Yourself On an Open Source Podcast"
 
 ### Hal Gottfried
