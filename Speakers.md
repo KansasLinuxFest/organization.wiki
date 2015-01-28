@@ -79,7 +79,11 @@ MySQL Community Manager at Oracle
 * https://twitter.com/stoker
 * https://opensourcedba.wordpress.com/
 
+### Dave Lester
+Open Source Developer Advocate at Twitter
+Apache Mesos/Aurora
 
 ## to confirm
 [[Invite Status]]
+
 
