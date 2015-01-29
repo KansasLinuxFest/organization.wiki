@@ -7,14 +7,6 @@ Here is an overview of possible speakers
 * https://www.linkedin.com/in/rcbowen
 Status :Expressed interest. Followup.
 
-
-
-### Chris Aniszczyk
-Head of Open Source at Twitter.
-* http://aniszczyk.org/
-* https://twitter.com/cra
-Status :Expressed interest. Followup.
-
 ### Mark Stinson
 * https://www.linkedin.com/in/markstinson
 
@@ -58,8 +50,6 @@ St. Joseph, MO 64506
 http://www.eecs.ku.edu/news/student-events/2014/04/acm-programming/
 
 
-### Frank Wiles
-revsys.com
 
 ### John 'Warthog9' Hawley ?
 Minnowboard
