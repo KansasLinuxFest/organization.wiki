@@ -83,6 +83,9 @@ MySQL Community Manager at Oracle
 Open Source Developer Advocate at Twitter
 Apache Mesos/Aurora
 
+### Frank Wiles
+revsys.com
+
 ## to confirm
 [[Invite Status]]
 
