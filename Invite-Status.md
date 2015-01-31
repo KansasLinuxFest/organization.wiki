@@ -13,12 +13,7 @@ Status :Expressed interest. Followup.
 ### Garrett Honeycutt
 * http://garretthoneycutt.com
 
-### Bruce Flanders 
-blflanders@mnu.edu
-MidAmerica Nazarene University
-2030 E. College Way
-Olathe, Kansas 66062
-United States 
+
 ### Dominic Canare
 * https://plus.google.com/+DominicCanare/posts
 
