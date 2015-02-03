@@ -86,6 +86,26 @@ Apache Mesos/Aurora
 ### Frank Wiles
 revsys.com
 
+### Kevin Lane
+* HP Enterprise Services
+* Omaha Linux Users Group.
+
+Linux Certifications
+I will be discussing the different types of certifications available for Linux, as well
+as diving into the requirements for each certification, training paths and costs.
+
+My goal is twofold, one to educate the community on the different certification paths, and
+two to provide information on the most cost-effective way to get certified. (with as little money as possible!)
+
+### Jacob Walker 
+
+Talk 1. Handling Private Data In Shared Code
+45-60 minute talk covering the problems and solutions involved with tracking secret data like database username/password and API keys in version control.
+
+Talk 2. Getting Started With Go
+45-60 minute talk introducing the programming language Go with an emphasis on what makes the language different, how to get started, and where to get help.
+
+
 ## to confirm
 [[Invite Status]]
 
