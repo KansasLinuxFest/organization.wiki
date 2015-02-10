@@ -5,6 +5,8 @@ where to send:
 
 ### free sites
 * http://www.prurgent.com/register.php
+* http://www.free-press-release.com/members/create.php?pkg=free
+* http://www.openpr.com/news/submit.html
 
 ### lists of lists
 * http://kspress.com/
@@ -12,3 +14,4 @@ where to send:
 * https://wiki.creativecommons.org/Where_to_Release_Software
 * http://meta.wikimedia.org/wiki/Press_release_logbook/pr-1mil/En
 * http://www.massmediadistribution.com/press-release-distribution/media-outlets-by-us-metro-area/341-kansas-city-mo-press-release-distribution.html
+* http://www.avangate.com/avangate-resources/article/press-release-distribution.htm
