@@ -7,9 +7,31 @@ where to send:
 * http://www.prurgent.com/register.php
 * http://www.free-press-release.com/members/create.php?pkg=free
 * http://www.openpr.com/news/submit.html
+* http://www.newswiretoday.com
+* http://news.thomasnet.com/submit-pr
+* http://www.theopenpress.com/
+* http://help.npr.org/npr/includes/customer/npr/custforms/contactus.aspx
+* http://www.freeprnow.com/addBriefing1.aspx
+
+## to check 
+* http://pressreleasespider.com/
+* http://pressexposure.com/
+* http://www.free-press-release.com
+* http://beforeitsnews.com/
+* http://www.i-newswire.com/
+* http://www.freeprnow.com/Join.aspx
+* http://www.1888pressrelease.com/
+* http://www.onlineprnews.com/
+* http://www.newsvine.com/
+* http://www.prlog.org/
+* http://betanews.com/contact
+* http://www.briefingwire.com/
+* http://www.eworldwire.com
+* http://www.myprgenie.com
 
 ### lists of lists
 * http://kspress.com/
+* http://mashable.com/2007/10/19/press-releases/
 * http://www.avangate.com/avangate-resources/article/press-release-distribution.htm
 * https://wiki.creativecommons.org/Where_to_Release_Software
 * http://meta.wikimedia.org/wiki/Press_release_logbook/pr-1mil/En
