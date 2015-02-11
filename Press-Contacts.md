@@ -12,6 +12,7 @@ where to send:
 * http://www.theopenpress.com/
 * http://help.npr.org/npr/includes/customer/npr/custforms/contactus.aspx
 * http://www.freeprnow.com/addBriefing1.aspx
+* https://www.infozine.com/news/users/op/ShowUserMenu/
 
 ## to check 
 * http://pressreleasespider.com/
