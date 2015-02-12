@@ -116,6 +116,9 @@ I'm the network administrator for the City of Hutchinson and we are running sipX
 Open Hardware hacking
 GSM network security hacking via Osmocom
 
+## Ben C. Roose
+TBA
+
 ## to confirm
 [[Invite Status]]
 
