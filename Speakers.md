@@ -105,6 +105,14 @@ Talk 1. Handling Private Data In Shared Code
 Talk 2. Getting Started With Go
 45-60 minute talk introducing the programming language Go with an emphasis on what makes the language different, how to get started, and where to get help.
 
+##Jeff Roberson
+JeffR@hutchgov.com
+Network Administrator
+City of Hutchinson
+www.hutchgov.com
+
+I'm the network administrator for the City of Hutchinson and we are running sipXecs which is based on Freeswitch. We have around 250 phones on the system and I didn't know if it would be fitting to have a talk about how the network here was built out to support VoIP as well as a discussion about Asterisk vs Freeswitch and how we decided to use one over the other. I could also discuss the merits of Asterisk and Freeswitch and how one would work better in different situations.
+
 
 ## to confirm
 [[Invite Status]]
