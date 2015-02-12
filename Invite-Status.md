@@ -1,5 +1,8 @@
 Here is an overview of possible speakers 
 
+### Brian Mc Spadden 
+* https://twitter.com/brianmcspadden
+
 ### Rich Bowen
 * Board Member Apache Foundation 
 * https://plus.google.com/+RichBowen/posts
