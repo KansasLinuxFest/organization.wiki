@@ -114,6 +114,7 @@ I'm the network administrator for the City of Hutchinson and we are running sipX
 
 ## Craig Comstock
 Open Hardware hacking
+GSM network security hacking via Osmocom
 
 ## to confirm
 [[Invite Status]]
