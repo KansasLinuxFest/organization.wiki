@@ -9,9 +9,6 @@ kansas based hacker/podcaster/linux guy
 ### james o keating
 james at okeating.net
 
-### Brian Mc Spadden 
-* https://twitter.com/brianmcspadden
-
 ### Alan Robertson
 
 * alanr@unix.sh
@@ -21,17 +18,18 @@ james at okeating.net
 cquinn@die.net
 Weasel Your Way to the Top: How to Handle a Technical Interview
 
-### Jonathan George 
+### Jonathan George
+Wichita
+jonathan@jdg.net
 "Crowdfunding, open source, and you. How to make a living doing what you love and giving back." 
 * http://twitter.com/jdg 
 *http://jdg.net
 
 ### Andrew Beals
+Kansas City
 * https://plus.google.com/+AndrewBeals
 
-
 ### Jim Duey
-
 Functional-Programming-A-Pragmatic-Introduction
 http://www.infoq.com/presentations/Functional-Programming-A-Pragmatic-Introduction
 
@@ -70,6 +68,7 @@ https://github.com/arguslab/ancor
 Topic : accessibility and assistive technology (AT) in Linux
 
 #### Seth Etter
+Wichita
 Node NPM
 http://devict.org/
 
@@ -113,6 +112,8 @@ www.hutchgov.com
 
 I'm the network administrator for the City of Hutchinson and we are running sipXecs which is based on Freeswitch. We have around 250 phones on the system and I didn't know if it would be fitting to have a talk about how the network here was built out to support VoIP as well as a discussion about Asterisk vs Freeswitch and how we decided to use one over the other. I could also discuss the merits of Asterisk and Freeswitch and how one would work better in different situations.
 
+## Craig Comstock
+Open Hardware hacking
 
 ## to confirm
 [[Invite Status]]
