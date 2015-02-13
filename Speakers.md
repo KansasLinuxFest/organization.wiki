@@ -72,7 +72,7 @@ Founder of devICT - Wichita Developer Community
 * https://twitter.com/sethetter
 * https://devict.org/
 
-Topic: The growth of node and npm
+Topic: The rise of node and npm
 
 ### Dave Stokes
 MySQL Community Manager at Oracle
