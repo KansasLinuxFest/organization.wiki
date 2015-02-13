@@ -65,10 +65,13 @@ Topic : accessibility and assistive technology (AT) in Linux
 
 #### Seth Etter
 Application Developer at BalancedComp
+
 Founder of devICT - Wichita Developer Community
+
 * http://sethetter.com
 * https://twitter.com/sethetter
 * https://devict.org/
+
 Topic: The growth of node and npm
 
 ### Dave Stokes
