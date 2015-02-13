@@ -14,10 +14,6 @@ james at okeating.net
 * alanr@unix.sh
 * http://assimilationsystems.com
 
-### Corey Quinn
-cquinn@die.net
-Weasel Your Way to the Top: How to Handle a Technical Interview
-
 ### Jonathan George
 Wichita
 jonathan@jdg.net
