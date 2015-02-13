@@ -64,9 +64,12 @@ https://github.com/arguslab/ancor
 Topic : accessibility and assistive technology (AT) in Linux
 
 #### Seth Etter
-Wichita
-Node NPM
-http://devict.org/
+Application Developer at BalancedComp
+Founder of devICT - Wichita Developer Community
+* http://sethetter.com
+* https://twitter.com/sethetter
+* https://devict.org/
+Topic: The growth of node and npm
 
 ### Dave Stokes
 MySQL Community Manager at Oracle
