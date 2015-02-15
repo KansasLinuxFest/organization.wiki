@@ -105,6 +105,11 @@ two to provide information on the most cost-effective way to get certified. (wit
 
 Jacob is a Wichita based software engineer with 5 years of professional experience. He is a co-organizer of devICT, Wichita's developer community. He has been involved in many types of custom software projects and most recently has taken on the role of running Ad Astra Academy, a developer training program in Wichita.
 
+* http://jacob-walker.com/
+* https://twitter.com/jcbwlkr
+* https://github.com/jcbwlkr
+* https://www.linkedin.com/in/jcbwlkr
+
 #### Presentation: Getting Started With Go
 
 This presentation introduces the programming language Go with an emphasis on what makes the language different, how to get started, and how to be a successful gopher.
