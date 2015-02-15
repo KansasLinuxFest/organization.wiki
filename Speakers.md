@@ -15,11 +15,14 @@ james at okeating.net
 * http://assimilationsystems.com
 
 ### Jonathan George
-Wichita
 jonathan@jdg.net
+
+Wichita
+
 "Crowdfunding, open source, and you. How to make a living doing what you love and giving back." 
+
 * http://twitter.com/jdg 
-*http://jdg.net
+* http://jdg.net
 
 ### Andrew Beals
 Kansas City
@@ -100,11 +103,11 @@ two to provide information on the most cost-effective way to get certified. (wit
 
 ### Jacob Walker 
 
-Talk 1. Handling Private Data In Shared Code
-45-60 minute talk covering the problems and solutions involved with tracking secret data like database username/password and API keys in version control.
+Jacob is a Wichita based software engineer with 5 years of professional experience. He is a co-organizer of devICT, Wichita's developer community. He has been involved in many types of custom software projects and most recently has taken on the role of running Ad Astra Academy, a developer training program in Wichita.
 
-Talk 2. Getting Started With Go
-45-60 minute talk introducing the programming language Go with an emphasis on what makes the language different, how to get started, and where to get help.
+#### Presentation: Getting Started With Go
+
+This presentation introduces the programming language Go with an emphasis on what makes the language different, how to get started, and how to be a successful gopher.
 
 ##Jeff Roberson
 JeffR@hutchgov.com
