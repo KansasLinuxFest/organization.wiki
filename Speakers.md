@@ -127,7 +127,10 @@ Open Hardware hacking
 GSM network security hacking via Osmocom
 
 ## Ben C. Roose
-TBA
+Systems Administrator for Dept. of Electrical Engineering & Computer Science, Wichita State University, including handling a number of departmental Linux servers and Debian-based LTSP (Linux Terminal Server Project) labs.
+
+Linux File Access Control
+An introduction to file and directory permissions, concepts of the Extend filesystem structure, and basic theory of hard/soft links with practical applications.
 
 ## to confirm
 [[Invite Status]]
