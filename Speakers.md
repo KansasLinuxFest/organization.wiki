@@ -127,10 +127,11 @@ Open Hardware hacking
 GSM network security hacking via Osmocom
 
 ## Ben C. Roose
-Systems Administrator for Dept. of Electrical Engineering & Computer Science, Wichita State University, including handling a number of departmental Linux servers and Debian-based LTSP (Linux Terminal Server Project) labs.
+Systems Administrator for Dept. of Electrical Engineering & Computer Science, Wichita State University, which includes handling a number of departmental Linux servers and Debian-based LTSP (Linux Terminal Server Project) labs. Also the 2014/15 president of the WSU Linux Users Group (WuLUG): https://www.facebook.com/wulug
 
-Linux File Access Control
-An introduction to file and directory permissions, concepts of the Extend filesystem structure, and basic theory of hard/soft links with practical applications.
+**Tutorial on Linux File Access Control**
+
+An introduction to file and directory permissions in Unix, concepts of the Extend filesystem structure, and basic theory of hard/soft links with practical applications.
 
 ## to confirm
 [[Invite Status]]
