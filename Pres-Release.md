@@ -23,7 +23,7 @@ The main part of the conference, from the 21st - 22nd October, has over 24 sched
 
 The full schedule and speakers directory can be found at the website. Sponsors and still welcome and if you would be interested in supporting the event please contact the organizers via the website. 
 
-So far, registrations for the conference have come from over 4 states around the country and worldwide. To find out more
+So far, registrations for the conference have come from all the country and worldwide. To find out more
 about the conference and to register, visit http://kansaslinuxfest.us.
 
 Media logos and posters can be found on the website.
