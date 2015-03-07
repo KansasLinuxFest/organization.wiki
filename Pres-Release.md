@@ -4,6 +4,8 @@ Draft, Not for publication
 Kansas Linux Fest 2015 Talks Announced
 March 21st-22nd, 2015
 
+![](http://www.kansaslinuxfest.us/images/klf15logo_twitter_white.png)
+
 http://www.kansaslinuxfest.us/
 
 Over 200 attendees are set to meet at the 1st annual Kansas Linux Fest for a weekend-long program of training, talks and workshops from the 21st to 22nd of March at the Lawrence Public Library in Lawrence, Kansas. The conferences is free and open to all people, being run by the non profit Free/Libre Open Source and Open Knowledge Association of Kansas and the Lawrence Linux User group. 
