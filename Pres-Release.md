@@ -8,42 +8,17 @@ March 21st-22nd, 2015
 
 http://www.kansaslinuxfest.us/
 
-Over 200 attendees are set to meet at the 1st annual Kansas Linux Fest for a weekend-long program of training, talks and workshops from the 21st to 22nd of March at the Lawrence Public Library in Lawrence, Kansas. The conferences is free and open to all people, being run by the non profit Free/Libre Open Source and Open Knowledge Association of Kansas and the Lawrence Linux User group. 
+Over 200 attendees are set to meet at the 1st annual Kansas Linux Fest for a weekend-long program of training, talks and workshops from the 21st to 22nd of March at the Lawrence Public Library in Lawrence, Kansas. The conferences is free and open to all people, being run by the non profit Free/Libre Open Source and Open Knowledge Association of Kansas and the Lawrence Linux User group. There is also no need to pay or preregister for the conference, but tickets are available and seating preferences will be given to those who have registered. Donations are accepted via online ticket sales, or at the door. 
 
-The Kansas Linux Fest is a Yearly Festival of sharing Code and Knowledge for Kansas and the region.
-It is not just focused on Linux, but is a venue for the community to meet and share experience and knowledge.
+There will be over twenty presenters giving technical presentations and hands-on workshops throughout the conference. Presenters include Dave Lester, Twitter's open source advocate, Frank Wiles, Revolution Systems, and Hal Gottfried, Open Hardware Group Kansas City CCCKC. Alan Robertson of Assimilation Systems will be presenting on an open source network security system. Oracle's MySQL community manager, Dave Stokes, will be presenting two technical talks on MySQL, a popular relational database. Researchers from KU and K-State and Wichita State University will be presenting as well as Linux User Groups in Wichita and Omaha. Presentations on mobile phone security and open source phone hardware as well as system and cloud security are planned.
 
-There will be over twenty speakers giving hour long technical presentations and hands on workshops. 
+The full schedule and speakers directory can be found at the website http://www.kansaslinuxfest.us/pages/schedule.html and http://www.kansaslinuxfest.us/pages/speakers.html. Sponsors and still welcome and if you would be interested in supporting the event please contact the organizers via the website or email info@kansaslinuxfest.us . 
 
-There will be keynote speakers from Twitters open source advocate Dave Lester, from local leaders such as Frank Wiles from Revolution Systems and Hal Gottfried from Open Hardware Group Kansas City CCCKC. Another keynote will be from Alan Robertson to talk about an open source network security system. We will have two technical sessions on Mysql from the oracle/mysql community manager. There will be talks from researchers from KU, K-State and Wichita State University as well as representatives from Linux user groups in Wichita and Omaha. There will be talks on mobile phone security and open source phone hardware as well as system and cloud security. 
-
-The Kansas Linux Fest is a new yearly festival for open source technology not just the popular Linux operating system but a diverse ecosystem of software projects and also knowledge sharing websites and projects. The conference is free and open to all people, but asks for donations to pay for marketing and extras. There is also no need to preregister for the conference, but tickets are available and seating preferences will be given to those who have registered.
-
-Organized by the non profit Kansas Open Source and Open Knowledge Association, it promises to bring together developers, designers, end users and business people. This year features talks the the open source gurus from Twitter and Oracle. It will feature talks on the computer security from the assimilation system and also from K-state.
-
-The main part of the conference, from the 21st - 22nd October, has over 24 scheduled talks from speakers from 4 Status and includes an panel discussion to talk about the state of the Software Freedom in Kansas and the area. 
-
-The full schedule and speakers directory can be found at the website. Sponsors and still welcome and if you would be interested in supporting the event please contact the organizers via the website. 
-
-So far, registrations for the conference have come from all the country and worldwide. To find out more
-about the conference and to register, visit http://kansaslinuxfest.us.
+To find out more about the conference and to register, visit http://kansaslinuxfest.us.
 
 Media logos and posters can be found on the website.
+http://www.kansaslinuxfest.us/pages/media.html
 
-For journalists covering this topic, we will answer some frequently asked questions.
+What is GNU/Linux? Linux is part of a powerful computer operating system that is distributed at no cost as an alternative to Windows or Apple OSX. Many devices from Internet servers to cable boxes to mission critical systems run Linux. Linux is developed collaboratively worldwide by companies and individual volunteers. Linux was started by Linus Torvalds in 1991. The GNU Project was started in 1984 by Richard Stallman, and replaces commercial UNIX software with all free and open source software.
 
-What is GNU/Linux?
-Linux is a powerful operating system kernel that is distributed at no cost with a large collection of software that runs a large part of the internet and mission critical systems. It built by a world wide network of people in an open and collaborative manner.
-https://en.wikipedia.org/wiki/Linux
-
-GNU is an older project than linux which continues to develop software tools that are used with the Linux Kernel. The GNU.org project was started in 1984 by Richard Stallman 
-https://en.wikipedia.org/wiki/GNU
-
-What is Free/Libre open source software? 
-Free software, software libre, or libre software or open source software is computer software that gives users the freedom to run the software for any purpose as well as to study, modify, and distribute the original software and the adapted versions.
-https://en.wikipedia.org/wiki/Free_and_open-source_software
-https://en.wikipedia.org/wiki/Free_software
-https://en.wikipedia.org/wiki/Open-source_software
-
-
-
+What is Free/Libre open source software? Free and open source software is software whose source code is open and available to anyone who wishes to improve it, study it, modify it, and share the original and the modifications with others.
