@@ -1,24 +1,24 @@
-where to send:
+# Contacted
 * http://www.kansaspress.ku.edu/
 * http://www.redhat.com/en/about/mediarelations/contact
-* fox for kc http://events.fox4kc.com/ news@wdaftv4.com http://fox4kc.com/contact/faq/
-
-### free sites
+* fox for kc http://events.fox4kc.com/ 
+* news@wdaftv4.com 
+* http://fox4kc.com/contact/faq/
 * http://www.prurgent.com/register.php
-* http://www.free-press-release.com/members/create.php?pkg=free
 * http://www.openpr.com/news/submit.html
-* http://www.newswiretoday.com
-* http://news.thomasnet.com/submit-pr
-* http://www.theopenpress.com/
+* http://www.top-best-news.com/
+* http://news.thomasnet.com/submit-pr pressreleases@productnews.com
 * http://help.npr.org/npr/includes/customer/npr/custforms/contactus.aspx
 * http://www.freeprnow.com/addBriefing1.aspx
+http://www.freeprnow.com/pr/kansas-linux-fest-2015-talks-announced-march-21st-22nd-2015
+http://events.kansascity.com/lawrence/events/kansas-linux-fest-march-212-/E0-001-081333648-7@2015032109
+* http://www.theopenpress.com/
+* http://beforeitsnews.com/
+
+### free sites
 * https://www.infozine.com/news/users/op/ShowUserMenu/
 
 ## to check 
-* http://pressreleasespider.com/
-* http://pressexposure.com/
-* http://www.free-press-release.com
-* http://beforeitsnews.com/
 * http://www.i-newswire.com/
 * http://www.freeprnow.com/Join.aspx
 * http://www.1888pressrelease.com/
