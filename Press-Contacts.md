@@ -5,6 +5,8 @@
 * news@wdaftv4.com 
 * http://fox4kc.com/contact/faq/
 * http://www.prurgent.com/register.php
+listed
+http://www.prurgent.com/2015-03-08/pressrelease378221.htm
 * http://www.openpr.com/news/submit.html
 * http://www.top-best-news.com/
 * http://news.thomasnet.com/submit-pr pressreleases@productnews.com
